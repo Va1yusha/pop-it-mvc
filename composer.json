@@ -1,0 +1,28 @@
+{
+    "name": "belek/practphp2",
+    "description": "practphp",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mongushb1ksh",
+            "email": "bitelgra@icloud.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": ">=7.4|^8.0",
+        "illuminate/database": "^9.0|^10.0",
+        "illuminate/events": "^9.0|^10.0",
+        "nikic/fast-route": "^2.0@dev",
+        "mongushb1ksh/collect": "dev-main",
+        "mongushb1ksh/hrvalidator": "dev-main"
+    },
+    "autoload": {
+        "psr-4": {
+            "Src\\": "core/Src/",
+            "": "app/"
+        }
+    }
+ 
+}
